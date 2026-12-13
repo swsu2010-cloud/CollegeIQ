@@ -1,0 +1,23 @@
+[server]
+address = "127.0.0.1"
+headless = true
+maxUploadSize = 5
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#00695c"
+backgroundColor = "#f6f8f6"
+secondaryBackgroundColor = "#eef3f1"
+textColor = "#132f34"
+borderColor = "#e0e6ef"
+baseRadius = "0.75rem"
+
+[theme.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef3fc"
+
+[client]
+toolbarMode = "minimal"
